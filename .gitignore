@@ -1,0 +1,21 @@
+# Cloned NSA / nsacyber repositories — checked out for local grep, not for
+# redistribution. Anyone reproducing this scan should run scan.sh, which
+# clones them fresh from upstream.
+nationalsecurityagency.github.io/
+lemongraph/
+enigma-simulator/
+emissary/
+qgis-latlontools-plugin/
+SIMP/
+fractalrabbit/
+DCP/
+nsacyber.github.io/
+GRASSMARLIN/
+goSecure/
+Event-Forwarding-Guidance/
+Mitigating-Web-Shells/
+
+# Scratch artifacts
+results/
+*.log
+.DS_Store
